@@ -8,3 +8,5 @@ snippet: "At the 2025 Berkshire Hathaway shareholder meeting, Warren Buffett tha
 Warren Buffet, [speaking at the 2025 Berkshire Hathaway shareholder convention](https://youtu.be/Uj2_olhS0cs?si=0QkZeZDZvFAxN4vA&t=35), following a 9-year, 680% increase in Berkshire's Apple investment:
 
 > I'm somewhat embarrassed to say that Tim Cook has made Berkshire a lot more money than I've ever made Berkshire Hathaway.
+
+Such a humble legend.
