@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Buffet thanks Tim Cook"
-tags: [video, workplace-dynamics, branding]
+tags: [warren-buffet,tim-cook,berkshire,apple,humility]
 snippet: "At the 2025 Berkshire Hathaway shareholder meeting, Warren Buffett thanked Tim Cook, saying Cook's leadership generated massive Apple gains that outpaced Buffett's own returns for Berkshire."
 ---
 
